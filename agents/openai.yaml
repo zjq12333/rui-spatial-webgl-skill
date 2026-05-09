@@ -1,0 +1,8 @@
+interface:
+  display_name: "Rui Spatial WebGL"
+  short_description: "Create Chinese-first 3D knowledge maps with R3F, force layouts, glass cards, and bloom."
+  brand_color: "#00F3FF"
+  default_prompt: "Use $rui-spatial-webgl to build a Chinese-first immersive 3D knowledge universe with smooth camera motion and glassmorphism detail cards."
+
+policy:
+  allow_implicit_invocation: true
